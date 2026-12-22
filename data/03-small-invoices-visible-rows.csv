@@ -1,0 +1,16 @@
+InvoiceId,CustomerId,InvoiceDate,BillingCity,BillingState,BillingCountry,BillingPostalCode,Number_of_Songs
+406,21,2013-12-04,Reno,NV,USA,89503,2
+407,23,2013-12-04,Boston,MA,USA,2113,2
+405,20,2013-11-21,Mountain View,CA,USA,94040-111,1
+399,42,2013-11-03,Bordeaux,,France,33000,2
+400,44,2013-11-03,Helsinki,,Finland,00530,2
+398,41,2013-10-21,Lyon,,France,69002,1
+392,4,2013-10-03,Oslo,,Norway,0171,2
+393,6,2013-10-03,Prague,,Czech Republic,14300,2
+391,3,2013-09-20,Montréal,QC,Canada,H2G1A7,1
+385,25,2013-09-02,Madison,WI,USA,53703,2
+386,27,2013-09-02,Tucson,AZ,USA,85719,2
+384,24,2013-08-20,Chicago,IL,USA,60611,1
+378,46,2013-08-02,Dublin,Dublin,Ireland,,2
+379,48,2013-08-02,Amsterdam,VV,Netherlands,1016,2
+377,45,2013-07-20,Budapest,,Hungary,H-1073,1
